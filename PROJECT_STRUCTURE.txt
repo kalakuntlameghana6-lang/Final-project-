@@ -1,0 +1,13 @@
+healthcare_appointment_no_show_project/
+|-- app.py
+|-- train_model.py
+|-- requirements.txt
+|-- README.md
+|-- report.pdf
+|-- powerbi_guide.md
+|-- data/
+|   `-- appointments.csv
+|-- models/
+|   `-- no_show_pipeline.joblib
+|-- outputs/
+    `-- generated after running train_model.py
